@@ -53,6 +53,8 @@ I am currently a third year student at New Era University pursuing a Bachelor of
     </table>
 
 <h2>Skill Sets</h2>
-<b>Programming Languages: </b>HTML, CSS, Java, JavaScript, SQL, Python, PHP
+<b>Programming Languages: </b>HTML, CSS, Java, JavaScript, SQL, Python, PHP.
 
-<b>Tools: </b>Visual Studio Code
+<b>Tools: </b>Visual Studio Code, PyCharm, Pentaho, Jaspersoft Studio, Laragon, Git, Postman.
+
+<b>Frameworks: </b>Laravel, Express.js, React.js
