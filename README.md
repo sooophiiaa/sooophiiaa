@@ -53,8 +53,20 @@ I am currently a third year student at New Era University pursuing a Bachelor of
     </table>
 
 <h2>Skill Sets</h2>
-<b>Programming Languages: </b>HTML, CSS, Java, JavaScript, SQL, Python, PHP.
-
-<b>Tools: </b>Visual Studio Code, PyCharm, Pentaho, Jaspersoft Studio, Laragon, Git, Postman.
-
-<b>Frameworks: </b>Laravel, Express.js, React.js
+<b>Languages: </b> Java, JavaScript, Python, PHP, SQL, HTML, CSS
+<br>
+<b>Frameworks & Libraries: </b> Laravel, Express.js, React.js, Numpy, Pygame
+<br>
+<b>Database & ETL: </b>MySQL, MongoDB, Pentaho, Jaspersoft Studio
+<br>
+<b>Developer Tools & Platforms: </b>Visual Studio Code, Pycharm, IntelliJ IDEA, PyCharm, Postman, Git, Github, Laragon
+<br>
+<b>Soft Skills: </b>
+<ul>
+        <li>Active & Clear Communication</li>
+        <li>Quality Assurance & Attention to Detail</li>
+        <li>Adaptability & Flexibility</li>
+        <li>Critical Thinking & Problem Solving</li>
+        <li>Time Management</li>
+        <li>Accountability</li>
+</ul>
