@@ -51,12 +51,12 @@ I am currently a third year student at New Era University pursuing a Bachelor of
             </tr>
                 <tr>
                 <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/3a75e63052385d6ba5f307f08f63126eb0ac090b/ProjMgmt101.pdf"> Project Management 101: A Young Professional's Guide</td>
-                <td align="center">Ask Lex Academy</td>
+                <td align="center">Ask Lex PH Academy</td>
                 <td align="center">September 27, 2025</td>
             </tr>
                 <tr>
                 <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/ba15c6b325f5eab9a2049613c6d15da77b6ce6d3/Analytics%20101%20for%20Businesses.pdf"> Analytics 101 for Businesses</td>
-                <td align="center">Ask Lex Academy</td>
+                <td align="center">Ask Lex PH Academy</td>
                 <td align="center">February 6, 2026</td>
             </tr>
                 <tr>
@@ -66,7 +66,7 @@ I am currently a third year student at New Era University pursuing a Bachelor of
             </tr>
                 <tr>
                 <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/8b6c8ccaf2ca955a6b23f4e556769da6cd1b06c4/Quality%20Assurance%20and%20Quality%20Control.pdf"> Quality Assurance and Quality Control</td>
-                <td align="center">Ask Lex Academy</td>
+                <td align="center">Ask Lex PH Academy</td>
                 <td align="center">July 25, 2026</td>
             </tr>
         </tbody>
