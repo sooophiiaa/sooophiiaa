@@ -1,5 +1,5 @@
 <h1>Hi! My name is Sophia Francine F. Tan</h1>
-I am currently a third year student at New Era University pursuing a Bachelor of Science in Information Technology.
+I am a fourth year Bachelor of Science in Information Technology student at New Era University.
 
 <h2>Education</h2>
 <table border="2">
