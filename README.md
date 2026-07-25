@@ -64,6 +64,11 @@ I am currently a third year student at New Era University pursuing a Bachelor of
                 <td align="center">Google for Education</td>
                 <td align="center">March 3, 2026</td>
             </tr>
+                <tr>
+                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/8b6c8ccaf2ca955a6b23f4e556769da6cd1b06c4/Quality%20Assurance%20and%20Quality%20Control.pdf"> Quality Assurance and Quality Control</td>
+                <td align="center">Ask Lex Academy</td>
+                <td align="center">July 25, 2026</td>
+            </tr>
         </tbody>
     </table>
 
