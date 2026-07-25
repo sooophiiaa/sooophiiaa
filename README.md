@@ -49,6 +49,11 @@ I am currently a third year student at New Era University pursuing a Bachelor of
                 <td align="center">Oracle</td>
                 <td align="center">December 16, 2024</td>
             </tr>
+                <tr>
+                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/ba15c6b325f5eab9a2049613c6d15da77b6ce6d3/Analytics%20101%20for%20Businesses.pdf"> Analytics 101 for Businesses</td>
+                <td align="center">Ask Lex Academy</td>
+                <td align="center">February 6, 2026</td>
+            </tr>
         </tbody>
     </table>
 
