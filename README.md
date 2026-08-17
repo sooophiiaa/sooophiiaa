@@ -79,7 +79,7 @@ I am a fourth year Bachelor of Science in Information Technology student at New 
 <br>
 <b>Database & ETL: </b>MySQL, MongoDB, Pentaho, Jaspersoft Studio
 <br>
-<b>Developer Tools & Platforms: </b>Visual Studio Code, Pycharm, IntelliJ IDEA, PyCharm, Postman, Git, Github, Laragon
+<b>Developer Tools & Platforms: </b>Visual Studio Code, IntelliJ IDEA, PyCharm, Postman, Git, Github, Laragon, Cisco Packet Tracer
 <br>
 <b>Soft Skills: </b>
 <ul>
