@@ -74,6 +74,11 @@ I am a fourth year Bachelor of Science in Information Technology student at New 
                 <td align="center">Technical Education and Skills Development Authority</td>
                 <td align="center">December 6, 2026</td>
             </tr>
+                <tr>
+                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/e7de4cbc975e1d0eddac3b9c4d8b2d3c68db07c2/MWSS%20COC.pdf"> Certificate of Completion</td>
+                <td align="center">Metropolitan Waterworks and Sewerage System</td>
+                <td align="center">November 26, 2026</td>
+            </tr>
         </tbody>
     </table>
 
@@ -82,9 +87,9 @@ I am a fourth year Bachelor of Science in Information Technology student at New 
 <br>
 <b>Frameworks & Libraries: </b> Laravel, Express.js, React.js, Numpy, Pygame
 <br>
-<b>Database & ETL: </b>MySQL, MongoDB, Pentaho, Jaspersoft Studio
+<b>Database & ETL: </b>MySQL, MongoDB, Pentaho
 <br>
-<b>Developer Tools & Platforms: </b>Visual Studio Code, IntelliJ IDEA, PyCharm, Postman, Git, Github, Laragon, Cisco Packet Tracer
+<b>Developer Tools & Platforms: </b>Visual Studio Code, IntelliJ IDEA, PyCharm, Postman, Git, Github, Laragon, Cisco Packet Tracer, Jaspersoft Studio
 <br>
 <b>Soft Skills: </b>
 <ul>
