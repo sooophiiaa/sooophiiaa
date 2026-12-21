@@ -70,14 +70,19 @@ I am a fourth year Bachelor of Science in Information Technology student at New 
                 <td align="center">July 25, 2026</td>
             </tr>
                 <tr>
+                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/e7de4cbc975e1d0eddac3b9c4d8b2d3c68db07c2/MWSS%20COC.pdf"> Certificate of Completion</td>
+                <td align="center">Metropolitan Waterworks and Sewerage System</td>
+                <td align="center">November 26, 2026</td>
+            </tr>
+                <tr>
                 <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/65f4665dd5f51da0938a277afddb608d2bd7838b/Developing%20Designs%20for%20User%20Interface.pdf"> Developing Designs for User Interface</td>
                 <td align="center">Technical Education and Skills Development Authority</td>
                 <td align="center">December 6, 2026</td>
             </tr>
                 <tr>
-                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/e7de4cbc975e1d0eddac3b9c4d8b2d3c68db07c2/MWSS%20COC.pdf"> Certificate of Completion</td>
-                <td align="center">Metropolitan Waterworks and Sewerage System</td>
-                <td align="center">November 26, 2026</td>
+                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/10a09b72151535c070d5a12d49a5899dfc87b7ba/Developing%20Designs%20for%20User%20Experience.pdf"> Developing Designs for User Experience</td>
+                <td align="center">Technical Education and Skills Development Authority</td>
+                <td align="center">December 21, 2026</td>
             </tr>
         </tbody>
     </table>
