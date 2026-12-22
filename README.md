@@ -84,6 +84,16 @@ I am a fourth year Bachelor of Science in Information Technology student at New 
                 <td align="center">Technical Education and Skills Development Authority</td>
                 <td align="center">December 21, 2026</td>
             </tr>
+                <tr>
+                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/9882adf5f913161f5c3650372b7728b7110eba93/Introduction%20to%20Cybersecurity%20Awareness.pdf"> Introduction to Cybersecurity Awareness</td>
+                <td align="center">HP LIFE</td>
+                <td align="center">December 22, 2026</td>
+            </tr>
+                <tr>
+                <td align="center"><a href="https://github.com/sooophiiaa/certificates/blob/9882adf5f913161f5c3650372b7728b7110eba93/Data%20Science%20%26%20Analytics.pdf"> Data Science & Analytics</td>
+                <td align="center">HP LIFE</td>
+                <td align="center">December 22, 2026</td>
+            </tr>
         </tbody>
     </table>
 
